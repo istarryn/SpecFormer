@@ -107,3 +107,4 @@ Specformer/
   title={SpecFormer: Mitigating Embedding and Attention Collapse via Spectral-Aware Transformer for Recommendation
 }
 ```
+# SpecFormer-ICDE
