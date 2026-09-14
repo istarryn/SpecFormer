@@ -96,18 +96,5 @@ Specformer/
 │   └── spec_ops.py               # SVD purification, sigma softening, spectral bias
 ```
 
-## Dependencies
 
-- TensorFlow >= 1.14
-
-## Citation
-
-```bibtex
-@article{cui2026specformer,
-  title={SpecFormer: Mitigating Embedding and Attention Collapse via Spectral-Aware Transformer for Recommendation},
-  author={Cui, Yu and Xu, Yi and Wang, Jiahao and Zhang, Hao and Zhang, Yu and Zeng, Xiaoyi and Wang, Can and Hu, Jinxin and Chen, Jiawei},
-  journal={arXiv preprint arXiv:2607.24025},
-  year={2026}
-}
-```
 
